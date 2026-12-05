@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "prettier": "3.9.10",
-    "turbo": "^2.11.10"
+    "turbo": "^2.11.13"
   },
   "engines": {
     "npm": ">=12.0.0",
